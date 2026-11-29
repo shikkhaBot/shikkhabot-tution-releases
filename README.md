@@ -1,15 +1,16 @@
 # ShikkhaBot Tution — অ্যাপ ডাউনলোড
 
-সর্বশেষ অ্যাপ: [ShikkhaBot-Tution-latest.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk) (v1.0.0)
+সর্বশেষ অ্যাপ: [ShikkhaBot-Tution-latest.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk) (v1.0.1)
 
 প্রাইভেট টিউটর, অভিভাবক ও শিক্ষার্থীদের টিউশন ম্যানেজমেন্ট অ্যাপ।
 ফোনে লিংকটি খুলে APK নামিয়ে ইনস্টল করুন (প্রথমবার "Install unknown apps" অনুমতি দিতে হতে পারে)।
 
 ## এই ভার্সনে নতুন
 
-পূর্ণ অডিট: নিরাপত্তা, বাগ ফিক্স, নতুন লোগো
+পূর্ণ অডিট: নিরাপত্তা, বাগ ফিক্স, নতুন লোগো ও অ্যানিমেটেড লগইন পাতা
 
 ## সব ভার্সন
 
+- [ShikkhaBot-Tution-1.0.1.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.0.1.apk)
 - [ShikkhaBot-Tution-1.0.0.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.0.0.apk)
 - [ShikkhaBot-Tution-0.1.0.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-0.1.0.apk)

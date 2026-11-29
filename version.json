@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "build_number": 3107,
-  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.0.0.apk",
+  "version": "1.0.1",
+  "build_number": 3110,
+  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.0.1.apk",
   "latest_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk",
-  "release_notes": "পূর্ণ অডিট: নিরাপত্তা, বাগ ফিক্স, নতুন লোগো",
-  "released_at": "2026-11-29T20:28:18Z"
+  "release_notes": "পূর্ণ অডিট: নিরাপত্তা, বাগ ফিক্স, নতুন লোগো ও অ্যানিমেটেড লগইন পাতা",
+  "released_at": "2026-11-29T20:37:49Z"
 }
