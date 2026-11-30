@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "build_number": 3114,
-  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.1.0.apk",
+  "version": "1.2.0",
+  "build_number": 3117,
+  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.2.0.apk",
   "latest_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk",
-  "release_notes": "নতুন: শিক্ষক প্রোফাইল ও খোঁজা, যুক্ত হওয়ার অনুরোধ, রিভিউ, প্রোফাইল ছবি, শ্রেণি ও ব্যাচ, অটো আইডি, বেতনের মাসভিত্তিক হিসাব ও রসিদ, ছুটি, পরীক্ষা, কুইজ, নোট, পুরো বাংলা/ইংরেজি, নতুন লোগো।",
-  "released_at": "2026-11-30T02:24:51Z"
+  "release_notes": "মসৃণ অ্যানিমেশন: ট্যাব বদলে Fade Through, পেজ খোলায় ডান থেকে স্লাইড, ব্যাক-সোয়াইপে পেজ আঙুলের সাথে সরে, লোডিংয়ে শিমার, নিচের বারের আইকন পপ করে, চাপলে ঢেউ ও হালকা কম্পন।",
+  "released_at": "2026-11-30T16:45:23Z"
 }
