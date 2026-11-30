@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "build_number": 3101,
+  "version": "1.2.0",
+  "build_number": 3102,
   "exe_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe",
-  "sha256": "0218ad721fc6c7e4707f7505abce3efca622cbf61c076f4dc071525af5002161",
-  "release_notes": "প্রথম Windows সফটওয়্যার",
-  "released_at": "2026-11-30T11:12:45Z"
+  "sha256": "317cd930d7c99847bd594ac983eb56ae1f7308fd8c8201b95c7b5c7ba0096732",
+  "release_notes": "মসৃণ অ্যানিমেশন: ট্যাব বদলে Fade Through, পেজ খোলায় ডান থেকে স্লাইড, ব্যাক-সোয়াইপে পেজ আঙুলের সাথে সরে, লোডিংয়ে শিমার, নিচের বারের আইকন পপ করে, চাপলে ঢেউ ও হালকা কম্পন।",
+  "released_at": "2026-11-30T16:37:49Z"
 }
