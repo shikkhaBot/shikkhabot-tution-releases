@@ -15,3 +15,7 @@
 - [ShikkhaBot-Tution-1.0.1.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.0.1.apk)
 - [ShikkhaBot-Tution-1.0.0.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.0.0.apk)
 - [ShikkhaBot-Tution-0.1.0.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-0.1.0.apk)
+
+## Windows সফটওয়্যার
+
+[ShikkhaBot-Tution-Setup-latest.exe](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe) নামিয়ে চালান।
