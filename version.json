@@ -1,12 +1,14 @@
 {
-  "version": "1.4.0",
-  "build_number": 3129,
-  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.4.0.apk",
+  "version": "1.4.1",
+  "build_number": 3133,
+  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.4.1.apk",
   "latest_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk",
-  "sha256": "e3c07a643e6f2d938ba755f676f6c9cb7dcfe842f3ee8cded3fa945eb4965441",
+  "sha256": "a5ca9242c7a54f464921b73b21151b39fac2468856af484ad1ffe3d16c4096ee",
   "arm64_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest-arm64.apk",
-  "arm64_sha256": "d582f08c293b16e02ca94a5808acaa31e80fc4440d18b89b95469767e1e5ed65",
-  "mirror_urls": [],
-  "release_notes": "বাসার লোকেশন (GPS/ম্যাপ), অটো যাত্রা: শিক্ষক রওনা ও পৌঁছানোর বার্তা, নেট ছাড়া হাজিরা, শুরু-শেষের সময়, হাজিরার ক্যালেন্ডার ও চার্ট",
-  "released_at": "2026-12-01T19:52:16Z"
+  "arm64_sha256": "12f201b3f293b50426132cdad6a027b62702b03856d18a5cd59a3e9c05311cff",
+  "mirror_urls": [
+    "https://github.com/shikkhabot/shikkhabot-tution-releases/releases/download/v1.4.1/ShikkhaBot-Tution-1.4.1.apk"
+  ],
+  "release_notes": "Windows: সাইড বার ছোট/বড় করার বোতাম (Ctrl+B)। বাসার লোকেশন (GPS/ম্যাপ), অটো যাত্রা: শিক্ষক রওনা ও পৌঁছানোর বার্তা, নেট ছাড়া হাজিরা, শুরু-শেষের সময়, হাজিরার ক্যালেন্ডার ও চার্ট",
+  "released_at": "2026-12-01T20:23:06Z"
 }
