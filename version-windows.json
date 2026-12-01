@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
-  "build_number": 3106,
+  "version": "1.4.0",
+  "build_number": 3107,
   "exe_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe",
-  "sha256": "54c79f8a471db56676afcc2e72bcfb8cca514c10762d8c2c06ae811a07ad293a",
-  "release_notes": "v1.3.0: সফটওয়্যারের ভেতরেই আপডেট, নতুন শিক্ষার্থী যোগের + বোতাম, ক্লাস রুটিন, লেখা কেটে যাওয়া ঠিক",
-  "released_at": "2026-12-01T19:12:41Z"
+  "sha256": "9b957d99d2228a6d80bf293d0f68280c47468ba77a35c48ee727debd26b2b895",
+  "release_notes": "বাসার লোকেশন (GPS/ম্যাপ), অটো যাত্রা: শিক্ষক রওনা ও পৌঁছানোর বার্তা, নেট ছাড়া হাজিরা, শুরু-শেষের সময়, হাজিরার ক্যালেন্ডার ও চার্ট",
+  "released_at": "2026-12-01T19:44:23Z"
 }
