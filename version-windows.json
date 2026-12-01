@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "build_number": 3102,
+  "version": "1.2.1",
+  "build_number": 3103,
   "exe_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe",
-  "sha256": "317cd930d7c99847bd594ac983eb56ae1f7308fd8c8201b95c7b5c7ba0096732",
-  "release_notes": "মসৃণ অ্যানিমেশন: ট্যাব বদলে Fade Through, পেজ খোলায় ডান থেকে স্লাইড, ব্যাক-সোয়াইপে পেজ আঙুলের সাথে সরে, লোডিংয়ে শিমার, নিচের বারের আইকন পপ করে, চাপলে ঢেউ ও হালকা কম্পন।",
-  "released_at": "2026-11-30T16:37:49Z"
+  "sha256": "5fa9fbe43938ea3dbdc7f46e87c088e28c627aebd9386f92e75abc50cf42946e",
+  "release_notes": "v1.2.1: নতুন Firebase প্রজেক্ট shikkhabot-tution-bd",
+  "released_at": "2026-12-01T16:21:48Z"
 }
