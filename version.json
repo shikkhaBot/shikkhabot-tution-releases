@@ -1,8 +1,14 @@
 {
-  "version": "1.2.2",
-  "build_number": 3121,
-  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.2.2.apk",
+  "version": "1.3.0",
+  "build_number": 3126,
+  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.3.0.apk",
   "latest_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk",
-  "release_notes": "প্রোফাইল ছবি আপলোড ঠিক করা হয়েছে",
-  "released_at": "2026-12-01T17:00:18Z"
+  "sha256": "2e9954f859ec47343fc02cc17b0488ce6a15b3e7d689d21ec8a3a70f8cfc6622",
+  "arm64_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest-arm64.apk",
+  "arm64_sha256": "1c00ffc6eaa6755feeaff586aef3cca8e0eafe8a7d812687b4f4854609a61af1",
+  "mirror_urls": [
+    "https://github.com/shikkhabot/shikkhabot-tution-releases/releases/download/v1.3.0/ShikkhaBot-Tution-1.3.0.apk"
+  ],
+  "release_notes": "v1.3.0: অ্যাপের ভেতরেই আপডেট (ব্রাউজার খোলে না), শিক্ষকের হোমে নতুন শিক্ষার্থী যোগের + বোতাম, ক্লাস রুটিন বোতাম, লেখা কেটে যাওয়া ঠিক",
+  "released_at": "2026-12-01T19:04:01Z"
 }
