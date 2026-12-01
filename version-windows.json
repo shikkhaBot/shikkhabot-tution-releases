@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
-  "build_number": 3103,
+  "version": "1.2.2",
+  "build_number": 3104,
   "exe_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe",
-  "sha256": "5fa9fbe43938ea3dbdc7f46e87c088e28c627aebd9386f92e75abc50cf42946e",
-  "release_notes": "v1.2.1: নতুন Firebase প্রজেক্ট shikkhabot-tution-bd",
-  "released_at": "2026-12-01T16:21:48Z"
+  "sha256": "f4246ebeb4ced113ab563a548cb4761baa48a0e23dbf9fafac3332fbd7489bec",
+  "release_notes": "v1.2.2: প্রোফাইল ছবি আপলোড ঠিক করা",
+  "released_at": "2026-12-01T17:12:44Z"
 }
