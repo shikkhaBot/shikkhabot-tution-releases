@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "build_number": 3117,
-  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.2.0.apk",
+  "version": "1.2.1",
+  "build_number": 3119,
+  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.2.1.apk",
   "latest_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk",
-  "release_notes": "মসৃণ অ্যানিমেশন: ট্যাব বদলে Fade Through, পেজ খোলায় ডান থেকে স্লাইড, ব্যাক-সোয়াইপে পেজ আঙুলের সাথে সরে, লোডিংয়ে শিমার, নিচের বারের আইকন পপ করে, চাপলে ঢেউ ও হালকা কম্পন।",
-  "released_at": "2026-11-30T16:45:23Z"
+  "release_notes": "নতুন সার্ভারে স্থানান্তর। অ্যাপ আবার চালু।",
+  "released_at": "2026-12-01T16:20:46Z"
 }

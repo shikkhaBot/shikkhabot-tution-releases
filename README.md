@@ -1,6 +1,6 @@
 # ShikkhaBot Tution — অ্যাপ ডাউনলোড
 
-সর্বশেষ অ্যাপ: [ShikkhaBot-Tution-latest.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk) (v1.2.0)
+সর্বশেষ অ্যাপ: [ShikkhaBot-Tution-latest.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk) (v1.2.1)
 
 Windows সফটওয়্যার: [ShikkhaBot-Tution-Setup-latest.exe](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe) (v1.2.0)
 
@@ -9,10 +9,11 @@ Windows সফটওয়্যার: [ShikkhaBot-Tution-Setup-latest.exe](htt
 
 ## এই ভার্সনে নতুন
 
-মসৃণ অ্যানিমেশন: ট্যাব বদলে Fade Through, পেজ খোলায় ডান থেকে স্লাইড, ব্যাক-সোয়াইপে পেজ আঙুলের সাথে সরে, লোডিংয়ে শিমার, নিচের বারের আইকন পপ করে, চাপলে ঢেউ ও হালকা কম্পন।
+নতুন সার্ভারে স্থানান্তর। অ্যাপ আবার চালু।
 
 ## সব ভার্সন
 
+- [ShikkhaBot-Tution-1.2.1.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.2.1.apk)
 - [ShikkhaBot-Tution-1.2.0.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.2.0.apk)
 - [ShikkhaBot-Tution-1.1.0.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.1.0.apk)
 - [ShikkhaBot-Tution-1.0.1.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.0.1.apk)
