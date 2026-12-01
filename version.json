@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
-  "build_number": 3119,
-  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.2.1.apk",
+  "version": "1.2.2",
+  "build_number": 3121,
+  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.2.2.apk",
   "latest_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk",
-  "release_notes": "নতুন সার্ভারে স্থানান্তর। অ্যাপ আবার চালু।",
-  "released_at": "2026-12-01T16:20:46Z"
+  "release_notes": "প্রোফাইল ছবি আপলোড ঠিক করা হয়েছে",
+  "released_at": "2026-12-01T17:00:18Z"
 }
