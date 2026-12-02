@@ -1,14 +1,14 @@
 {
-  "version": "1.8.2",
-  "build_number": 3153,
-  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.8.2.apk",
+  "version": "1.8.3",
+  "build_number": 3157,
+  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.8.3.apk",
   "latest_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk",
-  "sha256": "d2dc565049b7b3dac263f600acd427bfc986a6f96b2928099245dc819b26cb25",
+  "sha256": "07898cd0427119937322097e60ced13dbce9302a1ded7a662a8c45dfc0e390c3",
   "arm64_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest-arm64.apk",
-  "arm64_sha256": "eca5daa582ad6b8014677115dd723fbc53736e2c1dc57420b7c29f376675c0dc",
+  "arm64_sha256": "bdc7e919a4a52f1b426bb88b23aa8e3eb1ec2b014af0cfd0dd37e81603a72eb1",
   "mirror_urls": [
-    "https://github.com/shikkhabot/shikkhabot-tution-releases/releases/download/v1.8.2/ShikkhaBot-Tution-1.8.2.apk"
+    "https://github.com/shikkhabot/shikkhabot-tution-releases/releases/download/v1.8.3/ShikkhaBot-Tution-1.8.3.apk"
   ],
-  "release_notes": "কলে \"রিং হচ্ছে\" ও \"পাওয়া যাচ্ছে না\" দেখায়; কল ও চ্যাটে প্রোফাইল ছবি; লগইন পাতার ডিজাইন ঠিক।",
-  "released_at": "2026-12-02T11:56:14Z"
+  "release_notes": "অ্যাপ বন্ধ বা ফোন লক থাকলেও কল এলে সাধারণ ফোন কলের মতো রিং বাজবে ও পুরো পর্দায় কল দেখাবে।",
+  "released_at": "2026-12-02T17:42:48Z"
 }
