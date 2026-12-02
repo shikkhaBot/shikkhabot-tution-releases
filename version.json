@@ -1,14 +1,14 @@
 {
-  "version": "1.8.1",
-  "build_number": 3151,
-  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.8.1.apk",
+  "version": "1.8.2",
+  "build_number": 3153,
+  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.8.2.apk",
   "latest_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk",
-  "sha256": "46627fb4487875743355165d37c6effb0c79c1d1e145e96f89aa6d5bc09d541a",
+  "sha256": "d2dc565049b7b3dac263f600acd427bfc986a6f96b2928099245dc819b26cb25",
   "arm64_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest-arm64.apk",
-  "arm64_sha256": "b022f528140e337351527d9846186068bff6a439659e6ac40db00e18757f6e19",
+  "arm64_sha256": "eca5daa582ad6b8014677115dd723fbc53736e2c1dc57420b7c29f376675c0dc",
   "mirror_urls": [
-    "https://github.com/shikkhabot/shikkhabot-tution-releases/releases/download/v1.8.1/ShikkhaBot-Tution-1.8.1.apk"
+    "https://github.com/shikkhabot/shikkhabot-tution-releases/releases/download/v1.8.2/ShikkhaBot-Tution-1.8.2.apk"
   ],
-  "release_notes": "লগআউট করলে এখন লগইন পাতায় যায়। সুপার অ্যাডমিন, শিক্ষক, অভিভাবক, শিক্ষার্থী সবাই অ্যাপ থেকে কল করতে পারেন (ফ্রী প্ল্যানেও)।",
-  "released_at": "2026-12-02T11:22:15Z"
+  "release_notes": "কলে \"রিং হচ্ছে\" ও \"পাওয়া যাচ্ছে না\" দেখায়; কল ও চ্যাটে প্রোফাইল ছবি; লগইন পাতার ডিজাইন ঠিক।",
+  "released_at": "2026-12-02T11:56:14Z"
 }

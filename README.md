@@ -1,6 +1,6 @@
 # ShikkhaBot Tution — অ্যাপ ডাউনলোড
 
-সর্বশেষ অ্যাপ: [ShikkhaBot-Tution-latest.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk) (v1.8.1)
+সর্বশেষ অ্যাপ: [ShikkhaBot-Tution-latest.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk) (v1.8.2)
 
 Windows সফটওয়্যার: [ShikkhaBot-Tution-Setup-latest.exe](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe) (v1.8.1)
 
@@ -9,10 +9,11 @@ Windows সফটওয়্যার: [ShikkhaBot-Tution-Setup-latest.exe](htt
 
 ## এই ভার্সনে নতুন
 
-লগআউট করলে এখন লগইন পাতায় যায়। সুপার অ্যাডমিন, শিক্ষক, অভিভাবক, শিক্ষার্থী সবাই অ্যাপ থেকে কল করতে পারেন (ফ্রী প্ল্যানেও)।
+কলে "রিং হচ্ছে" ও "পাওয়া যাচ্ছে না" দেখায়; কল ও চ্যাটে প্রোফাইল ছবি; লগইন পাতার ডিজাইন ঠিক।
 
 ## সব ভার্সন
 
+- [ShikkhaBot-Tution-1.8.2.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.8.2.apk)
 - [ShikkhaBot-Tution-1.8.1.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.8.1.apk)
 - [ShikkhaBot-Tution-1.8.0.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.8.0.apk)
 - [ShikkhaBot-Tution-1.4.1.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.4.1.apk)
