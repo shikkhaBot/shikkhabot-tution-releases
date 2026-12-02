@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "build_number": 3108,
+  "version": "1.8.0",
+  "build_number": 3113,
   "exe_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe",
-  "sha256": "c3d0a28095eef9cf0143f138c6998c400502a22b2ab5c1eeb0e9891a3bd7bb39",
-  "release_notes": "Windows: সাইড বার ছোট/বড় করার বোতাম (Ctrl+B)। বাসার লোকেশন (GPS/ম্যাপ), অটো যাত্রা: শিক্ষক রওনা ও পৌঁছানোর বার্তা, নেট ছাড়া হাজিরা, শুরু-শেষের সময়, হাজিরার ক্যালেন্ডার ও চার্ট",
-  "released_at": "2026-12-01T20:13:52Z"
+  "sha256": "0cc591784d960c408ecc37ed13ba65bbee3ae40370c416363bc0977dc4092da8",
+  "release_notes": "চ্যাট ও কল, SMS, শিক্ষকের প্রোফাইল ও CV, রিপোর্ট কার্ড, ব্যাচ, সারাংশ, বেতন রিমাইন্ডার, লাইভ ম্যাপ, মতামত, ব্যাকআপ ও এক্সপোর্ট, অফলাইন।",
+  "released_at": "2026-12-02T02:09:08Z"
 }
