@@ -1,8 +1,8 @@
 {
-  "version": "1.8.1",
-  "build_number": 3115,
+  "version": "1.8.2",
+  "build_number": 3116,
   "exe_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe",
-  "sha256": "7a87ca123dc0a8f242c680ce50561ffafc4b60c657212ac3d4dee2c81c798952",
-  "release_notes": "লগআউট করলে এখন লগইন পাতায় যায়। সুপার অ্যাডমিন, শিক্ষক, অভিভাবক, শিক্ষার্থী সবাই অ্যাপ থেকে কল করতে পারেন (ফ্রী প্ল্যানেও)।",
-  "released_at": "2026-12-02T11:20:57Z"
+  "sha256": "9b48f41edd7670ef399633aaacdb707741310fb1b1d783bba8d8b9b64e4b676e",
+  "release_notes": "কলে \"রিং হচ্ছে\" ও \"পাওয়া যাচ্ছে না\" দেখায়; কল ও চ্যাটে প্রোফাইল ছবি; লগইন পাতার ডিজাইন ঠিক।",
+  "released_at": "2026-12-02T11:57:04Z"
 }
