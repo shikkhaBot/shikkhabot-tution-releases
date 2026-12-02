@@ -1,14 +1,14 @@
 {
-  "version": "1.8.0",
-  "build_number": 3147,
-  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.8.0.apk",
+  "version": "1.8.1",
+  "build_number": 3151,
+  "apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.8.1.apk",
   "latest_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk",
-  "sha256": "289f9fa49c31a6856dee5f3d4d8ce03f4ae0c627bc9b3e8c1612c901672c9915",
+  "sha256": "46627fb4487875743355165d37c6effb0c79c1d1e145e96f89aa6d5bc09d541a",
   "arm64_apk_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest-arm64.apk",
-  "arm64_sha256": "00027162b9c283562f0ed0e16bf2946d53b7b8c383ac82936f0f01cf0eb89328",
+  "arm64_sha256": "b022f528140e337351527d9846186068bff6a439659e6ac40db00e18757f6e19",
   "mirror_urls": [
-    "https://github.com/shikkhabot/shikkhabot-tution-releases/releases/download/v1.8.0/ShikkhaBot-Tution-1.8.0.apk"
+    "https://github.com/shikkhabot/shikkhabot-tution-releases/releases/download/v1.8.1/ShikkhaBot-Tution-1.8.1.apk"
   ],
-  "release_notes": "নতুন: চ্যাট ও অডিও/ভিডিও কল, অ্যাপ থেকে SMS, শিক্ষকের প্রোফাইল ও CV, মাসিক রিপোর্ট কার্ড, ব্যাচ ও টানা অনুপস্থিতি সতর্কতা, শিক্ষকের সারাংশ, বকেয়া বেতন রিমাইন্ডার, অভিভাবকের লাইভ ম্যাপ ও ক্লাসের ইতিহাস, মতামত, ব্যাকআপ ও Excel এক্সপোর্ট, অফলাইনে পুরো অ্যাপ, প্রাইভেসি পলিসি।",
-  "released_at": "2026-12-02T01:53:21Z"
+  "release_notes": "লগআউট করলে এখন লগইন পাতায় যায়। সুপার অ্যাডমিন, শিক্ষক, অভিভাবক, শিক্ষার্থী সবাই অ্যাপ থেকে কল করতে পারেন (ফ্রী প্ল্যানেও)।",
+  "released_at": "2026-12-02T11:22:15Z"
 }
