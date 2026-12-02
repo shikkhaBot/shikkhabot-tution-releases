@@ -1,8 +1,8 @@
 {
-  "version": "1.8.0",
-  "build_number": 3113,
+  "version": "1.8.1",
+  "build_number": 3115,
   "exe_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe",
-  "sha256": "0cc591784d960c408ecc37ed13ba65bbee3ae40370c416363bc0977dc4092da8",
-  "release_notes": "চ্যাট ও কল, SMS, শিক্ষকের প্রোফাইল ও CV, রিপোর্ট কার্ড, ব্যাচ, সারাংশ, বেতন রিমাইন্ডার, লাইভ ম্যাপ, মতামত, ব্যাকআপ ও এক্সপোর্ট, অফলাইন।",
-  "released_at": "2026-12-02T02:09:08Z"
+  "sha256": "7a87ca123dc0a8f242c680ce50561ffafc4b60c657212ac3d4dee2c81c798952",
+  "release_notes": "লগআউট করলে এখন লগইন পাতায় যায়। সুপার অ্যাডমিন, শিক্ষক, অভিভাবক, শিক্ষার্থী সবাই অ্যাপ থেকে কল করতে পারেন (ফ্রী প্ল্যানেও)।",
+  "released_at": "2026-12-02T11:20:57Z"
 }
