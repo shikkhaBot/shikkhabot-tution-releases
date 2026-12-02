@@ -1,6 +1,6 @@
 # ShikkhaBot Tution — অ্যাপ ডাউনলোড
 
-সর্বশেষ অ্যাপ: [ShikkhaBot-Tution-latest.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk) (v1.4.1)
+সর্বশেষ অ্যাপ: [ShikkhaBot-Tution-latest.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-latest.apk) (v1.8.0)
 
 Windows সফটওয়্যার: [ShikkhaBot-Tution-Setup-latest.exe](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe) (v1.4.1)
 
@@ -9,10 +9,11 @@ Windows সফটওয়্যার: [ShikkhaBot-Tution-Setup-latest.exe](htt
 
 ## এই ভার্সনে নতুন
 
-Windows: সাইড বার ছোট/বড় করার বোতাম (Ctrl+B)। বাসার লোকেশন (GPS/ম্যাপ), অটো যাত্রা: শিক্ষক রওনা ও পৌঁছানোর বার্তা, নেট ছাড়া হাজিরা, শুরু-শেষের সময়, হাজিরার ক্যালেন্ডার ও চার্ট
+নতুন: চ্যাট ও অডিও/ভিডিও কল, অ্যাপ থেকে SMS, শিক্ষকের প্রোফাইল ও CV, মাসিক রিপোর্ট কার্ড, ব্যাচ ও টানা অনুপস্থিতি সতর্কতা, শিক্ষকের সারাংশ, বকেয়া বেতন রিমাইন্ডার, অভিভাবকের লাইভ ম্যাপ ও ক্লাসের ইতিহাস, মতামত, ব্যাকআপ ও Excel এক্সপোর্ট, অফলাইনে পুরো অ্যাপ, প্রাইভেসি পলিসি।
 
 ## সব ভার্সন
 
+- [ShikkhaBot-Tution-1.8.0.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.8.0.apk)
 - [ShikkhaBot-Tution-1.4.1.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.4.1.apk)
 - [ShikkhaBot-Tution-1.4.0.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.4.0.apk)
 - [ShikkhaBot-Tution-1.3.0.apk](https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-1.3.0.apk)
