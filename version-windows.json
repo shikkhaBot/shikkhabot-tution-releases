@@ -1,8 +1,8 @@
 {
-  "version": "1.8.3",
-  "build_number": 3117,
+  "version": "1.8.4",
+  "build_number": 3118,
   "exe_url": "https://github.com/shikkhabot/shikkhabot-tution-releases/raw/main/ShikkhaBot-Tution-Setup-latest.exe",
-  "sha256": "380d6ef7a506404077b2fa1ba840143903b0e583294b656b8e5176151cf44e6e",
-  "release_notes": "অ্যাপ বন্ধ বা ফোন লক থাকলেও কল এলে সাধারণ ফোন কলের মতো রিং বাজবে ও পুরো পর্দায় কল দেখাবে।",
-  "released_at": "2026-12-02T18:26:41Z"
+  "sha256": "ded18ff57fedac134bdf2871c676b216e34673e98455005d06ce730f76afc171",
+  "release_notes": "v1.8.4: fix clipped text in class routine cards (#12)",
+  "released_at": "2026-12-03T10:40:44Z"
 }
